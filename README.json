@@ -15,8 +15,8 @@
             "id": 211330796,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-20T07:56:16Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-02T08:47:34Z",
+            "open_issues": 3,
             "owner": "ofdrw",
             "repo": "ofdrw",
             "stars": 1903,
@@ -140,7 +140,7 @@
             "open_issues": 0,
             "owner": "itlabers",
             "repo": "ofd-go",
-            "stars": 35,
+            "stars": 36,
             "topics": []
           },
           "first_seen": "2026-08-28T12:42:28.858Z"
@@ -407,7 +407,7 @@
             "open_issues": 2,
             "owner": "roy19831015",
             "repo": "OfdiumEx",
-            "stars": 60,
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T12:42:28.858Z"
@@ -417,7 +417,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:17:59.331Z",
+    "last_updated": "2026-12-02T22:39:25.936Z",
     "original_repository_info": {
       "archived": false,
       "description": "精选的中国开放文档格式(OFD)资源列表，包括标准规范、库、SDK、转换工具、阅读器和教程，为开发者和研究者提供全面参考。",
